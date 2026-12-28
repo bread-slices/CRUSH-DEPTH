@@ -19,6 +19,8 @@ Build a submersible in the yard, select jobs, launch from a surface vessel and u
 
 ![The glass-bubble submersible on the surface vessel](deck.webp)
 
+![A glass-bubble submersible diving underwater](underwater.webp)
+
 ## Play Look 6 — Glass Bubble
 
 1. Download [CRUSH-DEPTH-look6.zip](https://github.com/bread-slices/CRUSH-DEPTH/releases/download/look6/CRUSH-DEPTH-look6.zip).
