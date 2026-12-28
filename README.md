@@ -2,9 +2,20 @@
 
 A deep-sea submersible construction, exploration and salvage simulator built with [KELD](https://github.com/bread-slices/KELD).
 
-**[Project website](https://bread-slices.github.io/CRUSH-DEPTH/) · [Look 8.14 release](https://github.com/bread-slices/CRUSH-DEPTH/releases/tag/look8.14) · [Download the full game for Windows](https://github.com/bread-slices/CRUSH-DEPTH/releases/download/look8.14/CRUSH-DEPTH-look8.14.zip)**
+**[Project website](https://bread-slices.github.io/CRUSH-DEPTH/) · [Look 9.2 release](https://github.com/bread-slices/CRUSH-DEPTH/releases/tag/look9.2) · [Download the full game for Windows](https://github.com/bread-slices/CRUSH-DEPTH/releases/download/look9.2/CRUSH-DEPTH-look9.2.zip)**
 
-![Build a custom submersible in the workshop](workshop.webp)
+## Look 9.2 — The Trench is ready
+
+**10,900 metres · €800,000 scientific expedition · Four permanent instruments**
+
+![The Meridian trench submersible descending into the deep ocean](trench-meridian.webp)
+
+Reach full ocean depth in a dedicated trench submersible, constructed in a new second workshop bay. Build a titanium pressure sphere inside an external frame and fit specialized deep-rated equipment. Keep both boats and choose which to launch.
+
+- Establish a permanent scientific station: battery hub, seismometer, current meter and baited camera.
+- Navigate a trench wall with sediment ledges, deep-sea wildlife and currents.
+- Earn €140,000 per instrument with a €240,000 completion bonus.
+- Descend for approximately 50 minutes and ascend for another 50 minutes, without time acceleration. Save and quit mid-dive, then resume where you left off.
 
 ## Look 8.14 — The Titanic
 
@@ -19,6 +30,8 @@ Descend into the abyss to survey the Titanic's bow and stern, separated by 600 m
 The mission introduces deep-water challenges including foam compression, reduced effectiveness of blowing ballast, and releasable descent weights. All construction and diving advice refers to the game, not real-world engineering.
 
 ## The simulator
+
+![Build a custom submersible in the workshop](workshop.webp)
 
 Build a submersible in the yard, select jobs, launch from a surface vessel and undertake deep-sea expeditions.
 
@@ -39,18 +52,18 @@ Build a submersible in the yard, select jobs, launch from a surface vessel and u
 
 ![Cockpit view exploring the Drowned Halls](drowned-halls.webp)
 
-## Play Look 8.14 — The Titanic
+## Play Look 9.2 — The Trench
 
-1. Download [CRUSH-DEPTH-look8.14.zip](https://github.com/bread-slices/CRUSH-DEPTH/releases/download/look8.14/CRUSH-DEPTH-look8.14.zip).
+1. Download [CRUSH-DEPTH-look9.2.zip](https://github.com/bread-slices/CRUSH-DEPTH/releases/download/look9.2/CRUSH-DEPTH-look9.2.zip).
 2. Extract the entire ZIP.
 3. Run `CRUSH-DEPTH.exe` from the extracted directory.
 4. Follow the in-game tutorial or refer to the included `README.txt`.
 
 Windows x64; early development build. The full release archive includes the standalone executable, project assets, editable `crush.keld` and supporting KELD files. To edit/build the project, use KELD 0.22.1. The repository's automatically generated source archives contain only the website files; use the named game ZIP for the game source and executable.
 
-SHA-256: `05257d28b9b9b4e7cd48c1d327bb04d606e7df1cb914987e42416517fb564f12`
+SHA-256: `af482e5c0213c402bd43777e6f9a940442d879b88afff3c9af449e8293efabda`
 
-[Previous release — Look 7.4](https://github.com/bread-slices/CRUSH-DEPTH/releases/tag/look7.4) · [Look 6](https://github.com/bread-slices/CRUSH-DEPTH/releases/tag/look6)
+[Previous release — Look 8.14](https://github.com/bread-slices/CRUSH-DEPTH/releases/tag/look8.14) · [Look 7.4](https://github.com/bread-slices/CRUSH-DEPTH/releases/tag/look7.4) · [Look 6](https://github.com/bread-slices/CRUSH-DEPTH/releases/tag/look6)
 
 ## Made with KELD
 
