@@ -2,9 +2,21 @@
 
 A deep-sea submersible construction, exploration and salvage simulator built with [KELD](https://github.com/bread-slices/KELD).
 
-**[Project website](https://bread-slices.github.io/CRUSH-DEPTH/) · [Look 7.4 release](https://github.com/bread-slices/CRUSH-DEPTH/releases/tag/look7.4) · [Download the full game for Windows](https://github.com/bread-slices/CRUSH-DEPTH/releases/download/look7.4/CRUSH-DEPTH-look7.4.zip)**
+**[Project website](https://bread-slices.github.io/CRUSH-DEPTH/) · [Look 8.14 release](https://github.com/bread-slices/CRUSH-DEPTH/releases/tag/look8.14) · [Download the full game for Windows](https://github.com/bread-slices/CRUSH-DEPTH/releases/download/look8.14/CRUSH-DEPTH-look8.14.zip)**
 
 ![Build a custom submersible in the workshop](workshop.webp)
+
+## Look 8.14 — The Titanic
+
+**3,800 metres · €160,000 photography contract · 8 survey targets**
+
+Descend into the abyss to survey the Titanic's bow and stern, separated by 600 metres. The wreck is modelled from scratch. Build for the extreme depth, test your submersible unmanned on the cable, then follow the yellow sonar contact and photograph the targets before returning to the surface vessel. Plan on approximately 25 minutes descending and 40 minutes ascending in the game.
+
+![Deep-sea submersible on its descent](titanic-descent.webp)
+
+![Inside the submersible during the Titanic mission](titanic-cockpit.webp)
+
+The mission introduces deep-water challenges including foam compression, reduced effectiveness of blowing ballast, and releasable descent weights. All construction and diving advice refers to the game, not real-world engineering.
 
 ## The simulator
 
@@ -27,18 +39,18 @@ Build a submersible in the yard, select jobs, launch from a surface vessel and u
 
 ![Cockpit view exploring the Drowned Halls](drowned-halls.webp)
 
-## Play Look 7.4 — The Garden and the Drowned Halls
+## Play Look 8.14 — The Titanic
 
-1. Download [CRUSH-DEPTH-look7.4.zip](https://github.com/bread-slices/CRUSH-DEPTH/releases/download/look7.4/CRUSH-DEPTH-look7.4.zip).
+1. Download [CRUSH-DEPTH-look8.14.zip](https://github.com/bread-slices/CRUSH-DEPTH/releases/download/look8.14/CRUSH-DEPTH-look8.14.zip).
 2. Extract the entire ZIP.
 3. Run `CRUSH-DEPTH.exe` from the extracted directory.
 4. Follow the in-game tutorial or refer to the included `README.txt`.
 
 Windows x64; early development build. The full release archive includes the standalone executable, project assets, editable `crush.keld` and supporting KELD files. To edit/build the project, use KELD 0.22.1. The repository's automatically generated source archives contain only the website files; use the named game ZIP for the game source and executable.
 
-SHA-256: `0a115629ec7393be6f6464f02730a60612be73c42f0c070a8b3907e87f925d57`
+SHA-256: `05257d28b9b9b4e7cd48c1d327bb04d606e7df1cb914987e42416517fb564f12`
 
-[Previous release — Look 6](https://github.com/bread-slices/CRUSH-DEPTH/releases/tag/look6)
+[Previous release — Look 7.4](https://github.com/bread-slices/CRUSH-DEPTH/releases/tag/look7.4) · [Look 6](https://github.com/bread-slices/CRUSH-DEPTH/releases/tag/look6)
 
 ## Made with KELD
 
