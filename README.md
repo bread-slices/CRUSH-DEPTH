@@ -19,6 +19,15 @@ Reach full ocean depth in a dedicated trench submersible, constructed in a new s
 
 ![Meridian descending alongside the trench wall](trench-wall.webp)
 
+<details>
+<summary>More trench screenshots</summary>
+
+[![Meridian illuminating a sediment ledge and deep-sea wildlife](meridian-trench-ledge.webp)](meridian-trench-ledge.webp)
+
+[Open the interactive screenshot gallery](https://bread-slices.github.io/CRUSH-DEPTH/#screenshots).
+
+</details>
+
 ## Look 8.14 — The Titanic
 
 **3,800 metres · €160,000 photography contract · 8 survey targets**
