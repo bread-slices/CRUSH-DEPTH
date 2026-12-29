@@ -2,11 +2,23 @@
 
 A deep-sea submersible construction, exploration and salvage simulator built with [KELD](https://github.com/bread-slices/KELD).
 
-**[Project website](https://bread-slices.github.io/CRUSH-DEPTH/) · [Look 9.9.18 release](https://github.com/bread-slices/CRUSH-DEPTH/releases/tag/look9.9.18) · [Download the full game for Windows](https://github.com/bread-slices/CRUSH-DEPTH/releases/download/look9.9.18/CRUSH-DEPTH-look9.9.18.zip)**
+**[Project website](https://bread-slices.github.io/CRUSH-DEPTH/) · [Look 9.10.1 release](https://github.com/bread-slices/CRUSH-DEPTH/releases/tag/look9.10.1) · [Download the full game for Windows](https://github.com/bread-slices/CRUSH-DEPTH/releases/download/look9.10.1/CRUSH-DEPTH-look9.10.1.zip)**
+
+## Look 9.10.1 — Workshop Expansion & High-Performance Parts
+
+**Recommended download.** This build supersedes Look 9.9.18.
+
+- **Second workshop:** purchase for €250,000 at the main workshop door by pressing Q (LB on controller) twice. After purchase, Q/LB switches workshops at the door. Each has a work-boat and trench-boat bay, allowing up to four submersibles with shared funds.
+- **Racing thruster:** twice the thrust of the big thruster, drawing 16 kW.
+- **Cruising thruster:** nearly the thrust of the big thruster at less than half its power consumption, with slower spin-up and spin-down.
+- **Lithium battery:** 22 kWh, lighter than a lead battery; fails below 2,000 metres in the simulation.
+- **Pallet layout:** new parts stand clear of the descent weight.
+
+All existing expeditions remain available.
 
 ## Look 9.9.18 — Bug Fixes & Performance Optimizations
 
-**Recommended download.** This build supersedes Look 9.9.4.
+Previous performance update, now superseded by Look 9.10.1.
 
 - Corrected reef cache indexing to avoid redundant procedural generation.
 - Improved coral LOD, normal maps, visibility culling, shadow submission and rendering order.
@@ -34,7 +46,7 @@ All existing expeditions remain available, including the Titanic and the real-ti
 
 ![The Meridian trench submersible descending into the deep ocean](trench-meridian.webp)
 
-Reach full ocean depth in a dedicated trench submersible, constructed in a new second workshop bay. Build a titanium pressure sphere inside an external frame and fit specialized deep-rated equipment. Keep both boats and choose which to launch.
+Reach full ocean depth in a dedicated trench submersible, constructed in a new second workshop bay. Build a titanium pressure sphere inside an external frame and fit specialized deep-rated equipment. Keep both boats in each workshop and choose which to launch from your current workshop.
 
 - Establish a permanent scientific station: battery hub, seismometer, current meter and baited camera.
 - Navigate a trench wall with sediment ledges, deep-sea wildlife and currents.
@@ -101,18 +113,18 @@ Build a submersible in the yard, select jobs, launch from a surface vessel and u
 
 Estimated system requirements from the included `SPECS.txt`. Listed hardware has not been individually benchmarked. Actual performance may vary by hardware, settings and scene.
 
-## Play Look 9.9.18
+## Play Look 9.10.1
 
-1. Download [CRUSH-DEPTH-look9.9.18.zip](https://github.com/bread-slices/CRUSH-DEPTH/releases/download/look9.9.18/CRUSH-DEPTH-look9.9.18.zip).
+1. Download [CRUSH-DEPTH-look9.10.1.zip](https://github.com/bread-slices/CRUSH-DEPTH/releases/download/look9.10.1/CRUSH-DEPTH-look9.10.1.zip).
 2. Extract the entire ZIP.
 3. Run `CRUSH-DEPTH.exe` from the extracted directory.
 4. Follow the in-game tutorial or refer to the included `README.txt`. See `SPECS.txt` for estimated system requirements.
 
 Windows x64; early development build. The full release archive includes the standalone executable, project assets, editable `crush.keld` and supporting KELD files. To edit/build the project, use KELD 0.22.1. The repository's automatically generated source archives contain only the website files; use the named game ZIP for the game source and executable.
 
-SHA-256: `f2ab903c3cd064127aa9d5a4569006f8a6dfd7f0e5985b6bbe8967073ac38f85`
+SHA-256: `9aa00832c612b13e231c4caa309a83d9150eb574285a6ab5117ab2e9519dcccd`
 
-[Older releases (historical) — Look 9.2](https://github.com/bread-slices/CRUSH-DEPTH/releases/tag/look9.2) · [Look 8.14](https://github.com/bread-slices/CRUSH-DEPTH/releases/tag/look8.14) · [Look 7.4](https://github.com/bread-slices/CRUSH-DEPTH/releases/tag/look7.4) · [Look 6](https://github.com/bread-slices/CRUSH-DEPTH/releases/tag/look6)
+[Older releases (historical) — Look 9.9.18](https://github.com/bread-slices/CRUSH-DEPTH/releases/tag/look9.9.18) · [Look 9.2](https://github.com/bread-slices/CRUSH-DEPTH/releases/tag/look9.2) · [Look 8.14](https://github.com/bread-slices/CRUSH-DEPTH/releases/tag/look8.14) · [Look 7.4](https://github.com/bread-slices/CRUSH-DEPTH/releases/tag/look7.4) · [Look 6](https://github.com/bread-slices/CRUSH-DEPTH/releases/tag/look6)
 
 ## Made with KELD
 
