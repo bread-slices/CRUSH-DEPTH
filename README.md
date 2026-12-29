@@ -2,7 +2,18 @@
 
 A deep-sea submersible construction, exploration and salvage simulator built with [KELD](https://github.com/bread-slices/KELD).
 
-**[Project website](https://bread-slices.github.io/CRUSH-DEPTH/) · [Look 9.9.4 release](https://github.com/bread-slices/CRUSH-DEPTH/releases/tag/look9.9.4) · [Download the full game for Windows](https://github.com/bread-slices/CRUSH-DEPTH/releases/download/look9.9.4/CRUSH-DEPTH-look9.9.4.zip)**
+**[Project website](https://bread-slices.github.io/CRUSH-DEPTH/) · [Look 9.9.18 release](https://github.com/bread-slices/CRUSH-DEPTH/releases/tag/look9.9.18) · [Download the full game for Windows](https://github.com/bread-slices/CRUSH-DEPTH/releases/download/look9.9.18/CRUSH-DEPTH-look9.9.18.zip)**
+
+## Look 9.9.18 — Bug Fixes & Performance Optimizations
+
+**Recommended download.** This build supersedes Look 9.9.4.
+
+- Corrected reef cache indexing to avoid redundant procedural generation.
+- Improved coral LOD, normal maps, visibility culling, shadow submission and rendering order.
+- Improved fish navigation and schooling.
+- Fixed the waterline mask texture binding conflict and water surfaces appearing inside the cabin.
+
+All existing expeditions remain available.
 
 ## Look 9.9.4 — Expedition refinements
 
@@ -90,18 +101,18 @@ Build a submersible in the yard, select jobs, launch from a surface vessel and u
 
 Estimated system requirements from the included `SPECS.txt`. Listed hardware has not been individually benchmarked. Actual performance may vary by hardware, settings and scene.
 
-## Play Look 9.9.4
+## Play Look 9.9.18
 
-1. Download [CRUSH-DEPTH-look9.9.4.zip](https://github.com/bread-slices/CRUSH-DEPTH/releases/download/look9.9.4/CRUSH-DEPTH-look9.9.4.zip).
+1. Download [CRUSH-DEPTH-look9.9.18.zip](https://github.com/bread-slices/CRUSH-DEPTH/releases/download/look9.9.18/CRUSH-DEPTH-look9.9.18.zip).
 2. Extract the entire ZIP.
 3. Run `CRUSH-DEPTH.exe` from the extracted directory.
 4. Follow the in-game tutorial or refer to the included `README.txt`. See `SPECS.txt` for estimated system requirements.
 
 Windows x64; early development build. The full release archive includes the standalone executable, project assets, editable `crush.keld` and supporting KELD files. To edit/build the project, use KELD 0.22.1. The repository's automatically generated source archives contain only the website files; use the named game ZIP for the game source and executable.
 
-SHA-256: `d39258205a65543fbf67615708efe92d9eb3568ad0e67cc4cde5ae255956a2ce`
+SHA-256: `f2ab903c3cd064127aa9d5a4569006f8a6dfd7f0e5985b6bbe8967073ac38f85`
 
-[Previous release — Look 9.2](https://github.com/bread-slices/CRUSH-DEPTH/releases/tag/look9.2) · [Look 8.14](https://github.com/bread-slices/CRUSH-DEPTH/releases/tag/look8.14) · [Look 7.4](https://github.com/bread-slices/CRUSH-DEPTH/releases/tag/look7.4) · [Look 6](https://github.com/bread-slices/CRUSH-DEPTH/releases/tag/look6)
+[Older releases (historical) — Look 9.2](https://github.com/bread-slices/CRUSH-DEPTH/releases/tag/look9.2) · [Look 8.14](https://github.com/bread-slices/CRUSH-DEPTH/releases/tag/look8.14) · [Look 7.4](https://github.com/bread-slices/CRUSH-DEPTH/releases/tag/look7.4) · [Look 6](https://github.com/bread-slices/CRUSH-DEPTH/releases/tag/look6)
 
 ## Made with KELD
 
