@@ -61,6 +61,19 @@ Build a submersible in the yard, select jobs, launch from a surface vessel and u
 
 ![Cockpit view exploring the Drowned Halls](drowned-halls.webp)
 
+## System requirements
+
+| | Minimum | Recommended |
+|---|---|---|
+| Plays at | 1080p, Low | 1440p, High |
+| Windows | 10, 64-bit | 10 or 11, 64-bit |
+| Processor | Intel Core i5-6500 / AMD Ryzen 3 1200 | Intel Core i5-10400 / AMD Ryzen 5 3600 |
+| Memory | 8 GB | 16 GB |
+| Graphics card | GeForce GTX 1050 Ti / Radeon RX 560, 4 GB | GeForce RTX 2060 / Radeon RX 5600 XT, 6 GB |
+| Disk space | 500 MB | 500 MB |
+
+Estimated system requirements for the Windows build. Actual performance may vary by hardware, settings and scene.
+
 ## Play Look 9.2 — The Trench
 
 1. Download [CRUSH-DEPTH-look9.2.zip](https://github.com/bread-slices/CRUSH-DEPTH/releases/download/look9.2/CRUSH-DEPTH-look9.2.zip).
