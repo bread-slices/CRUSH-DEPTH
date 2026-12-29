@@ -17,13 +17,13 @@ Reach full ocean depth in a dedicated trench submersible, constructed in a new s
 - Earn €140,000 per instrument with a €240,000 completion bonus.
 - Descend for approximately 50 minutes and ascend for another 50 minutes, without time acceleration. Save and quit mid-dive, then resume where you left off.
 
+![Meridian descending alongside the trench wall](trench-wall.webp)
+
 ## Look 8.14 — The Titanic
 
 **3,800 metres · €160,000 photography contract · 8 survey targets**
 
 Descend into the abyss to survey the Titanic's bow and stern, separated by 600 metres. The wreck is modelled from scratch. Build for the extreme depth, test your submersible unmanned on the cable, then follow the yellow sonar contact and photograph the targets before returning to the surface vessel. Plan on approximately 25 minutes descending and 40 minutes ascending in the game.
-
-![Deep-sea submersible on its descent](titanic-descent.webp)
 
 ![Inside the submersible during the Titanic mission](titanic-cockpit.webp)
 
