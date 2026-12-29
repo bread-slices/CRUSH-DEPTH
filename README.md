@@ -2,7 +2,20 @@
 
 A deep-sea submersible construction, exploration and salvage simulator built with [KELD](https://github.com/bread-slices/KELD).
 
-**[Project website](https://bread-slices.github.io/CRUSH-DEPTH/) · [Look 9.2 release](https://github.com/bread-slices/CRUSH-DEPTH/releases/tag/look9.2) · [Download the full game for Windows](https://github.com/bread-slices/CRUSH-DEPTH/releases/download/look9.2/CRUSH-DEPTH-look9.2.zip)**
+**[Project website](https://bread-slices.github.io/CRUSH-DEPTH/) · [Look 9.9.4 release](https://github.com/bread-slices/CRUSH-DEPTH/releases/tag/look9.9.4) · [Download the full game for Windows](https://github.com/bread-slices/CRUSH-DEPTH/releases/download/look9.9.4/CRUSH-DEPTH-look9.9.4.zip)**
+
+## Look 9.9.4 — Expedition refinements
+
+A substantial quality update for construction, instrumentation and deep-sea exploration.
+
+- **Workshop data sheet:** visualize weight, buoyancy, trim, estimated vertical speed and the effects of each ballast release before launching.
+- **Independent ballast release:** assign weights to DROP 1 and DROP 2 individually.
+- **Cabin computer:** optional live depth, speed, altitude above ground, remaining iron, battery endurance, oxygen, CO₂, water ingress, pressure, damage and dive history.
+- **Exploration lighting:** adjustable lamp orientations, steerable swivel lamp and four replenishable flares.
+- **Expedition handling:** return to the workshop without losing the boat; refinements to hull damage, trim and saved-dive telemetry.
+- **History:** a short film available from the main menu.
+
+All existing expeditions remain available, including the Titanic and the real-time Trench mission.
 
 ## Look 9.2 — The Trench is ready
 
@@ -70,22 +83,25 @@ Build a submersible in the yard, select jobs, launch from a surface vessel and u
 | Processor | Intel Core i5-6500 / AMD Ryzen 3 1200 | Intel Core i5-10400 / AMD Ryzen 5 3600 |
 | Memory | 8 GB | 16 GB |
 | Graphics card | GeForce GTX 1050 Ti / Radeon RX 560, 4 GB | GeForce RTX 2060 / Radeon RX 5600 XT, 6 GB |
+| Graphics API | OpenGL 3.3 | OpenGL 4.3 |
 | Disk space | 500 MB | 500 MB |
+| Controls | Keyboard and mouse | Controller or keyboard and mouse |
+| Sound | Any | Headphones |
 
-Estimated system requirements for the Windows build. Actual performance may vary by hardware, settings and scene.
+Estimated system requirements from the included `SPECS.txt`. Listed hardware has not been individually benchmarked. Actual performance may vary by hardware, settings and scene.
 
-## Play Look 9.2 — The Trench
+## Play Look 9.9.4
 
-1. Download [CRUSH-DEPTH-look9.2.zip](https://github.com/bread-slices/CRUSH-DEPTH/releases/download/look9.2/CRUSH-DEPTH-look9.2.zip).
+1. Download [CRUSH-DEPTH-look9.9.4.zip](https://github.com/bread-slices/CRUSH-DEPTH/releases/download/look9.9.4/CRUSH-DEPTH-look9.9.4.zip).
 2. Extract the entire ZIP.
 3. Run `CRUSH-DEPTH.exe` from the extracted directory.
-4. Follow the in-game tutorial or refer to the included `README.txt`.
+4. Follow the in-game tutorial or refer to the included `README.txt`. See `SPECS.txt` for estimated system requirements.
 
 Windows x64; early development build. The full release archive includes the standalone executable, project assets, editable `crush.keld` and supporting KELD files. To edit/build the project, use KELD 0.22.1. The repository's automatically generated source archives contain only the website files; use the named game ZIP for the game source and executable.
 
-SHA-256: `af482e5c0213c402bd43777e6f9a940442d879b88afff3c9af449e8293efabda`
+SHA-256: `d39258205a65543fbf67615708efe92d9eb3568ad0e67cc4cde5ae255956a2ce`
 
-[Previous release — Look 8.14](https://github.com/bread-slices/CRUSH-DEPTH/releases/tag/look8.14) · [Look 7.4](https://github.com/bread-slices/CRUSH-DEPTH/releases/tag/look7.4) · [Look 6](https://github.com/bread-slices/CRUSH-DEPTH/releases/tag/look6)
+[Previous release — Look 9.2](https://github.com/bread-slices/CRUSH-DEPTH/releases/tag/look9.2) · [Look 8.14](https://github.com/bread-slices/CRUSH-DEPTH/releases/tag/look8.14) · [Look 7.4](https://github.com/bread-slices/CRUSH-DEPTH/releases/tag/look7.4) · [Look 6](https://github.com/bread-slices/CRUSH-DEPTH/releases/tag/look6)
 
 ## Made with KELD
 
