@@ -2,11 +2,27 @@
 
 A deep-sea submersible construction, exploration and salvage simulator built with [KELD](https://github.com/bread-slices/KELD).
 
-**[Project website](https://bread-slices.github.io/CRUSH-DEPTH/) · [Look 9.10.1 release](https://github.com/bread-slices/CRUSH-DEPTH/releases/tag/look9.10.1) · [Download the full game for Windows](https://github.com/bread-slices/CRUSH-DEPTH/releases/download/look9.10.1/CRUSH-DEPTH-look9.10.1.zip)**
+**[Project website](https://bread-slices.github.io/CRUSH-DEPTH/) · [Look 9.15 release](https://github.com/bread-slices/CRUSH-DEPTH/releases/tag/look9.15) · [Download the full game for Windows](https://github.com/bread-slices/CRUSH-DEPTH/releases/download/look9.15/CRUSH-DEPTH-look9.15.zip)**
+
+## Look 9.15 — PETREL Sport Sub, Pressure Housings & Navigation
+
+**Recommended download.** This build supersedes Look 9.10.1.
+
+![PETREL sport submersible exploring the coral reef](petrel-reef.webp)
+
+- **PETREL sport submersible:** a purchasable three-seat sub capable of 12 knots in the simulation, with a panoramic glass cockpit.
+- **Sealed component housings:** round pressure housing for two lithium batteries; a work-boat box for three lithium batteries and both instruments. Choose wall thickness, load components, close the lid and tighten its bolts.
+- **Gyro unit:** measures turn rate and estimates velocity, with error accumulating over time.
+- **Doppler log:** gives ground-relative velocity within 200 m of the seabed. Either sensor enables the cockpit motion display with a direction-of-travel arrow.
+- **Workshop refinements:** four adjustable runner lengths and illuminated cabin screens while in the workshop.
+
+All existing expeditions, the second workshop and high-performance parts remain available.
+
+![PETREL viewed from behind over the reef](petrel-rear.webp)
 
 ## Look 9.10.1 — Workshop Expansion & High-Performance Parts
 
-**Recommended download.** This build supersedes Look 9.9.18.
+Previous workshop and performance-parts update, now superseded by Look 9.15.
 
 - **Second workshop:** purchase for €250,000 at the main workshop door by pressing Q (LB on controller) twice. After purchase, Q/LB switches workshops at the door. Each has a work-boat and trench-boat bay, allowing up to four submersibles with shared funds.
 - **Racing thruster:** twice the thrust of the big thruster, drawing 16 kW.
@@ -18,7 +34,7 @@ All existing expeditions remain available.
 
 ## Look 9.9.18 — Bug Fixes & Performance Optimizations
 
-Previous performance update, now superseded by Look 9.10.1.
+Previous performance update, now superseded by newer releases.
 
 - Corrected reef cache indexing to avoid redundant procedural generation.
 - Improved coral LOD, normal maps, visibility culling, shadow submission and rendering order.
@@ -113,18 +129,18 @@ Build a submersible in the yard, select jobs, launch from a surface vessel and u
 
 Estimated system requirements from the included `SPECS.txt`. Listed hardware has not been individually benchmarked. Actual performance may vary by hardware, settings and scene.
 
-## Play Look 9.10.1
+## Play Look 9.15
 
-1. Download [CRUSH-DEPTH-look9.10.1.zip](https://github.com/bread-slices/CRUSH-DEPTH/releases/download/look9.10.1/CRUSH-DEPTH-look9.10.1.zip).
+1. Download [CRUSH-DEPTH-look9.15.zip](https://github.com/bread-slices/CRUSH-DEPTH/releases/download/look9.15/CRUSH-DEPTH-look9.15.zip).
 2. Extract the entire ZIP.
 3. Run `CRUSH-DEPTH.exe` from the extracted directory.
 4. Follow the in-game tutorial or refer to the included `README.txt`. See `SPECS.txt` for estimated system requirements.
 
 Windows x64; early development build. The full release archive includes the standalone executable, project assets, editable `crush.keld` and supporting KELD files. To edit/build the project, use KELD 0.22.1. The repository's automatically generated source archives contain only the website files; use the named game ZIP for the game source and executable.
 
-SHA-256: `9aa00832c612b13e231c4caa309a83d9150eb574285a6ab5117ab2e9519dcccd`
+SHA-256: `16227ff8d177eed7c63f1455b4aa07f735a5c6b8138f4e0dff2cd463e7635f71`
 
-[Older releases (historical) — Look 9.9.18](https://github.com/bread-slices/CRUSH-DEPTH/releases/tag/look9.9.18) · [Look 9.2](https://github.com/bread-slices/CRUSH-DEPTH/releases/tag/look9.2) · [Look 8.14](https://github.com/bread-slices/CRUSH-DEPTH/releases/tag/look8.14) · [Look 7.4](https://github.com/bread-slices/CRUSH-DEPTH/releases/tag/look7.4) · [Look 6](https://github.com/bread-slices/CRUSH-DEPTH/releases/tag/look6)
+[Older releases (historical) — Look 9.10.1](https://github.com/bread-slices/CRUSH-DEPTH/releases/tag/look9.10.1) · [Look 9.9.18](https://github.com/bread-slices/CRUSH-DEPTH/releases/tag/look9.9.18) · [Look 9.2](https://github.com/bread-slices/CRUSH-DEPTH/releases/tag/look9.2) · [Look 8.14](https://github.com/bread-slices/CRUSH-DEPTH/releases/tag/look8.14) · [Look 7.4](https://github.com/bread-slices/CRUSH-DEPTH/releases/tag/look7.4) · [Look 6](https://github.com/bread-slices/CRUSH-DEPTH/releases/tag/look6)
 
 ## Made with KELD
 
